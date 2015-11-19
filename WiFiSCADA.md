@@ -11,5 +11,5 @@ Steps:
 3. Create a slave node using Arduino
 4. Create a master node with NodeMCU
   * Resources: https://github.com/nodemcu/nodemcu-firmware/wiki/nodemcu_api_en
-5. Create a webserver (a JSON (Webservice)[https://en.wikipedia.org/wiki/Web_service]?) to control NodeMCU via WiFi
+5. Create a webserver (a [JSON-RPC](https://en.wikipedia.org/wiki/JSON-RPC) or a [Webservice](https://en.wikipedia.org/wiki/Web_service)) to control NodeMCU via WiFi
 6. Control NodeMCU webserver using javascript or Python
